@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.ipynb_checkpoints/
+data/raw/
+
+# Ignore generated datasets by default
+data/processed/*
+!data/processed/customer_segments.csv
+!data/processed/demand_forecast_january_2026.csv
+!data/processed/inventory_risk_analysis.csv
+
+# Keep large trained models local
+models/

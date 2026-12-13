@@ -1,0 +1,22 @@
+
+=======================================================
+DATASET: Clean
+=======================================================
+customer_master.csv: 10,000 records
+inventory_snapshot.csv: 21,228 records
+promotions.csv: 100 records
+sales_transactions.csv: 9,972,038 records
+sku_inventory_flags.csv: 600 records
+sku_master.csv: 5,000 records
+store_master.csv: 30 records
+
+=======================================================
+DATASET: Contaminated
+=======================================================
+customer_master.csv: 10,000 records
+inventory_snapshot.csv: 26,408 records
+promotions.csv: 100 records
+sales_transactions.csv: 9,945,511 records
+sku_inventory_flags.csv: 600 records
+sku_master.csv: 5,000 records
+store_master.csv: 30 records

@@ -1,0 +1,5 @@
+DEMAND FORECASTING MODEL RESULTS
+--------------------------------
+MAE: 13.12
+RMSE: 25.35
+R2 Score: 0.9659

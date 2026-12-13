@@ -1,0 +1,5 @@
+inventory_status,inventory_records,affected_stores,affected_products
+Below Safety Stock,1013,30,910
+Critical,2810,30,272
+Healthy,15366,30,3832
+Reorder Required,2039,30,1652
