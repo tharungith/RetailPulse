@@ -159,3 +159,10 @@ streamlit run dashboard/app.py
 RetailPulse demonstrates an end-to-end retail analytics workflow, from data quality investigation and feature engineering to machine learning, inventory analysis, and interactive business intelligence.
 
 The project showcases practical skills in Python, data engineering, machine learning, and dashboard development.
+## Live Dashboard
+
+Explore the deployed RetailPulse application:
+
+**[Open RetailPulse Dashboard](https://retailpulse-tharun.streamlit.app/)**
+
+The interactive dashboard includes customer segmentation, demand forecasting, and inventory risk analytics.
